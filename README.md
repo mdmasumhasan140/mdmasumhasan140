@@ -10,18 +10,17 @@ I study antenna design and wireless communication. My work includes modelling a 
 
 For my master's research, I'm interested in **antenna optimization and RF and microwave engineering**. One question I'd like to explore is whether machine learning can help select promising antenna geometries for full-wave electromagnetic simulation.
 
-## Featured project · 2.4 GHz stacked-disc Wi-Fi antenna
+## Featured project
 
-I used the finite element method in Ansys HFSS to study how disc dimensions, spacing, feed position and reflector placement affect antenna performance.
+### [2.4 GHz stacked-disc Wi-Fi antenna](https://github.com/mdmasumhasan140/stacked-disc-wifi-antenna)
 
-| Design | Result |
-| --- | --- |
-| Final geometry | Five stacked discs |
-| Simulated resonance | 2.400 GHz |
-| Simulated minimum S₁₁ | −20.42 dB |
-| Prototype | Fabricated. No vector network analyzer measurements were taken. |
+<a href="https://github.com/mdmasumhasan140/stacked-disc-wifi-antenna">
+  <img src="https://raw.githubusercontent.com/mdmasumhasan140/stacked-disc-wifi-antenna/main/prototype.png" width="280" alt="Fabricated stacked-disc Wi-Fi antenna prototype">
+</a>
 
-I also examined simulated radiation patterns and gain. The prototype's RF performance remains experimentally unverified.
+I designed and optimized a five-disc Wi-Fi antenna in Ansys HFSS. The final model achieved a **simulated S₁₁ of −20.42 dB at 2.400 GHz**. I fabricated a prototype, and its input match has yet to be verified with a vector network analyzer (VNA).
+
+The project repository includes the HFSS model view, parameter sweeps, simulated radiation patterns, and prototype documentation.
 
 ## Publications
 
