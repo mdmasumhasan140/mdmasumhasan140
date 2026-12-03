@@ -41,6 +41,7 @@ I contributed to Wi-Fi signal strength data collection, MATLAB and Python analys
 | Project | Work completed |
 | --- | --- |
 | [FPGA traffic light controller](https://github.com/mdmasumhasan140/fpga-traffic-light-controller) | Four-state controller reconstructed in Verilog from my EGO1 Artix-7 course design, with a self-checking SystemVerilog testbench. |
+| [Spectrogram-based signal classification](https://github.com/mdmasumhasan140/matlab-spectrogram-cnn) | Trained a MATLAB CNN to classify six synthetic signal types. The course report recorded 589/600 correct predictions on the separate hard test set. |
 | Industrial machine health monitoring | Simulated an IoT framework for condition monitoring and predictive maintenance. |
 | Speech recognition | Studied and simulated speech recognition in MATLAB. |
 | Automotive taillight controller | Designed, prototyped and tested a digital logic circuit for turn signals, braking and emergency flashing. |
