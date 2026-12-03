@@ -1,16 +1,63 @@
-## Hi there 👋
+![Md Masum Hasan Maruf — Antenna Design and RF & Microwave Engineering](banner.png)
 
-<!--
-**mdmasumhasan140/mdmasumhasan140** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-174A77?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=eGRhLooAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-356B43?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-0374-2716)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-006C72?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Md-Maruf-18)
 
-Here are some ideas to get you started:
+I'm **Md Masum Hasan Maruf**, a B.Eng. student in Electronic Information Engineering at **Nanjing University of Information Science and Technology (NUIST)**, China. I expect to graduate in June 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I study antenna design and wireless communication. My work includes modelling a stacked-disc Wi-Fi antenna in Ansys HFSS and developing Python simulations for industrial wireless sensor networks.
+
+For my master's research, I'm interested in **antenna optimization and RF and microwave engineering**. One question I'd like to explore is whether machine learning can help select promising antenna geometries for full-wave electromagnetic simulation.
+
+## Featured project · 2.4 GHz stacked-disc Wi-Fi antenna
+
+I used the finite element method in Ansys HFSS to study how disc dimensions, spacing, feed position and reflector placement affect antenna performance.
+
+| Design | Result |
+| --- | --- |
+| Final geometry | Five stacked discs |
+| Simulated resonance | 2.400 GHz |
+| Simulated minimum S₁₁ | −20.42 dB |
+| Prototype | Fabricated. No vector network analyzer measurements were taken. |
+
+I also examined simulated radiation patterns and gain. The prototype's RF performance remains experimentally unverified.
+
+## Publications
+
+**2026 · First and corresponding author**  
+[Measurement-Uncertainty-Driven Transmission Scheduling for Industrial Wireless Sensor Networks: A Stability Dichotomy in Freshness-Fair Allocation](https://doi.org/10.30574/gjeta.2026.29.2.0333)  
+*Global Journal of Engineering and Technology Advances*, 29(2), 119–131.
+
+I developed the mathematical model, derived theoretical results, implemented the Python simulations and wrote the original manuscript.
+
+**2025 · Co-author**  
+[Wi-Fi Indoor Location Method Based on Improved Fingerprint Technique](https://doi.org/10.24018/ejece.2025.9.2.704)  
+*European Journal of Electrical Engineering and Computer Science*, 9(2), 33–39.
+
+I contributed to Wi-Fi signal strength data collection, MATLAB and Python analysis, the literature review and manuscript preparation.
+
+## Selected engineering projects
+
+| Project | Work completed |
+| --- | --- |
+| FPGA traffic light controller | Implemented a Moore finite-state machine in Verilog on an EGO1 Artix-7 FPGA. |
+| Industrial machine health monitoring | Simulated an IoT framework for condition monitoring and predictive maintenance. |
+| Speech recognition | Studied and simulated speech recognition in MATLAB. |
+| Automotive taillight controller | Designed, prototyped and tested a digital logic circuit for turn signals, braking and emergency flashing. |
+
+## Engineering tools
+
+| Area | Languages and tools |
+| --- | --- |
+| Electromagnetic and system simulation | Ansys HFSS, MATLAB, Simulink |
+| Scientific computing | Python, NumPy, SciPy, pandas, Matplotlib, scikit-learn |
+| Electronics and circuit simulation | Proteus, Multisim, LTspice |
+| Embedded systems and programming | C, Java, Verilog, Arduino IDE, Code Composer Studio |
+
+## Scholarships
+
+- **NUIST Longshan C Scholarship** · Three consecutive academic years, 2024–25 through 2026–27
+- **NUIST Freshman Scholarship** · 2023–24
+
+I'm currently learning Git and organizing my engineering projects so others can follow the design decisions, simulation methods and limitations behind each result.
